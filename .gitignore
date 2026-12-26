@@ -1,0 +1,15 @@
+# 构建中间产物
+build/
+build_log.txt
+*.log
+
+# 本地测试与截图
+_test_*/
+shot_*.bmp
+*.tmp
+
+# 编辑器 / 系统
+.vs/
+*.user
+Thumbs.db
+desktop.ini
